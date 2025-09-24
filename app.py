@@ -326,7 +326,5 @@ def main():
         - DD de MMMM a DD de MMMM de 2025 DESTINO.xlsx
         """)
 
-import os
-port = int(os.environ.get("PORT", 8501))  # Padrão 8501 para Streamlit
 if __name__ == "__main__":
-    st.run(["streamlit", "run", __file__, "--server.port", str(port), "--server.headless", "true"])
+    main()
